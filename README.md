@@ -1,2 +1,2 @@
 # python_for_beginners
-basic python projects
+Here are some basic or beginner-level python projects that i have created
